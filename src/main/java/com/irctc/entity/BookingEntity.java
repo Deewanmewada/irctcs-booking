@@ -23,7 +23,7 @@ public class BookingEntity {
 	private LocalDate journeyDate;
 
 	private String travelClass;
-
+	
 	private String passengerName;
 
 	private Integer age;
