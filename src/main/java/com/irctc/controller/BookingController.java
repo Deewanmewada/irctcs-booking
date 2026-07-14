@@ -62,7 +62,6 @@ public class BookingController {
 	}
 	
 	//findBY userId
-	
 	@GetMapping("findbyuserid/{userId}")
 	public List<BookingResponse> findByUserId(@PathVariable("userId") String userId,@RequestParam int pageNumber, @RequestParam int pageSize ){
 		
