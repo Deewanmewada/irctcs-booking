@@ -5,6 +5,7 @@ import java.time.LocalDate;
 public class BookingRequest {
 	
 		private String fromStation;
+		
 	    private String toStation;
 	    private LocalDate journeyDate;
 	    private String travelClass;
