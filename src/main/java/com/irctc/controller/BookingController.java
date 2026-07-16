@@ -26,12 +26,12 @@ public class BookingController {
 	@Autowired
 	BookingService bookingService;
 	
-	@PostMapping("confirmticket")
-	public BookingResponse doBooking(@RequestBody BookingRequest request) {
-		return bookingService.doBooking(request);
-		
-		
-	}
+//	@PostMapping("confirmticket")
+//	public BookingResponse doBooking(@RequestBody BookingRequest request) {
+//		return bookingService.doBooking(request);
+//		
+//		
+//	}
 	
 	//get by pnr
 	@GetMapping("/status/{pnrNumber}")
