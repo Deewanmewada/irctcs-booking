@@ -28,7 +28,6 @@ public class BookingController {
 	
 	@PostMapping("confirmticket")
 	public BookingResponse doBooking(@RequestBody BookingRequest request) {
-		
 		return bookingService.doBooking(request);
 		
 		
@@ -37,7 +36,6 @@ public class BookingController {
 	//get by pnr
 	@GetMapping("/status/{pnrNumber}")
 	public BookingStatusResponse getStatus(@PathVariable String pnrNumber) {
-		
 		return bookingService.getStatus(pnrNumber);
 		
 	}
